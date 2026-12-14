@@ -1,16 +1,16 @@
 # Hi, I'm Sathvik
 
-**Software Developer | AI, Full-Stack Web Development, and Hardware Design**
+**Component Engineer | VLSI and Digital Hardware**
 
-I build practical software across web applications, machine learning, and digital hardware. My work focuses on turning complex ideas into reliable, maintainable solutions.
+I work on digital hardware components and VLSI design, with hands-on experience in Verilog and the ASIC implementation flow.
 
 ## Featured Projects
 
 | Project | Area | Technologies |
 |---|---|---|
-| [Mindcare-chatbot](https://github.com/sathvik0023/Mindcare-chatbot) | AI-powered mental wellness platform | React, Node.js, Express, AI APIs |
-| [HEART-DISEASE-PREDICTION](https://github.com/sathvik0023/HEART-DISEASE-PREDICTION) | Machine-learning health analysis | Python, Jupyter Notebook, Data Science |
 | [TERNARY-CONTENT-ADDRESSABLE-MEMORY](https://github.com/sathvik0023/TERNARY-CONTENT-ADDRESSABLE-MEMORY) | Parameterized TCAM ASIC design | Verilog, Cadence Tools, Digital VLSI |
+| [HEART-DISEASE-PREDICTION](https://github.com/sathvik0023/HEART-DISEASE-PREDICTION) | Machine-learning health analysis | Python, Jupyter Notebook, Data Science |
+| [Mindcare-chatbot](https://github.com/sathvik0023/Mindcare-chatbot) | AI-powered mental wellness platform | React, Node.js, Express, AI APIs |
 | [CollegeOLX](https://github.com/sathvik0023/CollegeOLX) | Campus marketplace | Java, Spring Boot, React, MongoDB |
 
 ## Tech Stack
@@ -26,6 +26,6 @@ I build practical software across web applications, machine learning, and digita
 
 ## Connect
 
-Open to collaborating on software, AI, and hardware projects.
+Open to collaborating on digital hardware and VLSI projects.
 
 ![Profile Views](https://komarev.com/ghpvc/?username=sathvik0023&style=flat-square&color=0e75b6)
